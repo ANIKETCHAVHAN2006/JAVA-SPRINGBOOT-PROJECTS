@@ -12,7 +12,7 @@ import java.io.IOException;
 import java.util.List;
 
 @RestController
-//@CrossOrigin(origins = "//frontend link -> "http://localhost:3000"")
+@CrossOrigin(origins = "*")
 public class PostController {
 
     @Autowired
